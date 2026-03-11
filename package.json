@@ -1,11 +1,11 @@
 {
-  "name": "openai-search-mcp",
+  "name": "@iflow-mcp/lie5860-openai-search-mcp",
   "version": "0.1.1",
   "description": "MCP server for AI model search capabilities using OpenAI-compatible APIs",
   "type": "module",
   "main": "dist/server.js",
   "bin": {
-    "openai-search": "bin/openai-search.js"
+    "iflow-mcp-lie5860-openai-search-mcp": "bin/openai-search.js"
   },
   "scripts": {
     "build": "tsc",
